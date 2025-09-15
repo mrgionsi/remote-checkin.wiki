@@ -47,3 +47,10 @@ The system supports secure file uploads with:
 - OCR processing for document verification
 
 For detailed email configuration instructions, see [`backend/EMAIL_CONFIG.md`](https://github.com/mrgionsi/remote-checkin/tree/main/backend/EMAIL_CONFIG.md).
+
+## Additional Documentation
+
+- **[Email Configuration Guide](backend/EMAIL_CONFIG.md)**: Detailed instructions for setting up email functionality
+- **[Google OAuth Setup](GOOGLE_OAUTH_README.md)**: Instructions for Google authentication integration
+- **[Portal Integration](PORTALE_ALLOGGI_INTEGRATION.md)**: Integration with external booking portals
+- **[SOAP API Documentation](SOAP_API_DOCUMENTATION.md)**: SOAP API integration documentation
